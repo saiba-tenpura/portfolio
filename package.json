@@ -39,6 +39,6 @@
     "sharp@0.34.5": true,
     "vue-demi@0.14.10": true,
     "esbuild@0.28.2": true,
-    "better-sqlite3@13.0.3": true
+    "better-sqlite3@13.2.0": true
   }
 }
